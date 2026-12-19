@@ -1,7 +1,7 @@
 Summary:	Very simple ARP scanner
 Name:           arpscan
 Version:        0.10
-Release:        3
+Release:        4
 License:	GPLv2
 Group:		Networking/Other
 URL:		https://wizard.ae.krakow.pl/~jb/arpscan/
